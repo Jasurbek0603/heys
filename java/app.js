@@ -1,7 +1,7 @@
 // 1 - solution
 // import { showAge } from "./function.js";
 
-import { anilmalInfo } from "./function";
+// import { anilmalInfo } from "./function";
 
 // console.log(showAge(1 + 6));
 
